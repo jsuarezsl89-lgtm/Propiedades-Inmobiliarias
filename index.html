@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluehouse Inmobiliaria</title>
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <link rel="stylesheet" href="assets/css/estilos_cartas.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="box-header">
+        <div>
+            <a href="index.html"><img class="logo" src="assets/img/inmobiliaria.png" alt="logo"></a>
+        </div>
+
+        <div>
+           <nav class="menu">
+                <a class="link-nav" href="index.html">HOME</a>
+                <a class="link-nav" href="#">NOSOTROS</a>
+                <a class="link-nav" href="propiedades_venta.html">EN VENTA</a>
+                <a class="link-nav" href="propiedades_alquiler.html">EN ALQUILER</a>
+                <a class="link-nav" href="#">CONTACTO</a>
+           </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="box">
+            <h1 class="titulo">Tu nuevo hogar te está esperando</h1>
+            <h2 class="titulo">Compra o arrienda propiedades con el respaldo de expertos inmobiliarios</h2>
+            <div class="box__links">
+                <a class="link" href="#">CONTACTAR</a>
+                <a class="link" href="#">VER PROPIEDADES</a>
+            </div>
+        </div>
+
+        <div class="box__propiedades-venta">
+            <h3 class="subtitulos">Propiedades en venta</h3>
+            <div class="propiedades__ventas" id="propiedades__ventas">
+            </div>
+            <a class="btn-accion" href="propiedades_venta.html">Ver todas las propiedades en venta</a>
+        </div>
+       
+        <div class="box__propiedades-alquiler">
+            <h3 class="subtitulos">Propiedades en alquiler</h3>
+            <div class="propiedades__alquiler" id="propiedades__alquiler">
+            </div>
+            <a class="btn-accion" href="propiedades_alquiler.html">Ver todas las propiedades en alquiler</a>
+        </div>
+    </main>
+
+    <div class="modal-overlay">
+        <div class="modal">
+            <button class="modal-close">X</button>
+            <p class="modal-smoke"></p>
+            <p class="modal-pets"></p>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div>
+           <h4>BLUE HOUSE</h4>
+           <nav class="menu-footer">
+                <a class="link-nav__footer" href="index.html">Home</a>
+                <a class="link-nav__footer" href="#">Nosotros</a>
+                <a class="link-nav__footer" href="propiedades_venta.html">Proyectos en venta</a>
+                <a class="link-nav__footer" href="propiedades_alquiler.html">Proyectos en alquiler</a>
+                <a class="link-nav__footer" href="#">Contacto</a>
+           </nav>
+        </div>
+
+        <div id="proyectos">
+            <h4>PROYECTOS</h4>
+            <p class="proyectos">Arq Domo</p>
+            <p class="proyectos">Condominio Urbe</p>
+            <p class="proyectos">Edificio Igevec</p>
+            <p class="proyectos">Edificio Atlanta</p>
+            <p class="proyectos">Condominio Rodo</p>
+        </div>
+
+        <div>
+            <a href="index.html"><img class="logo" src="assets/img/inmobiliaria.png" alt="logo"></a>
+            <p class="contacto">Brickell, Miami, FL – 1450 SE 1st Ave</p>
+            <p class="contacto">ventas@bluehouse.com</p>
+            <p class="contacto">+1 (305) 555-0198</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/propiedades.js"></script>
+</body>
+</html>
